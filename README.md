@@ -155,7 +155,7 @@ print(np.mean(matrix))
 ---
 
 # Video Presentasi
-
+https://youtu.be/reQ7SdxckZQ?si=NBpuaznGgTRg6AxN
 
 ---
 
